@@ -5,6 +5,7 @@ Hi I'm Simant Shekhar Singh (BlackBlueberry01)
 Arduino & Robotics Developer | Exploring ROS, Python, CAD & AI/ML | Mechanical Engineering , MNIT Jaipur 
 
 About Section
+
 I’m Simant Shekhar Singh, a Mechanical Engineering student at MNIT Jaipur with a strong passion for robotics and aviation technology. I have hands on experience in Arduino based embedded systems, and I’m building my skills in ROS, Python, CAD design, and AI/ML. During my internship at RAN (Robotics Association of Nepal, I developed many bots, gaining practical experience in mechatronics and control systems.Beyond technical work, I have mentored students through the Ujjwal Education Program, organized events. I aim to combine engineering, software, and aviation to innovate in autonomous systems and pursue advanced studies in aeronautics.
 
 Core Expertise  
