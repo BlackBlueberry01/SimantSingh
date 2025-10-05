@@ -2,6 +2,7 @@
 GitHub Profile
 
 Hi I'm Simant Shekhar Singh (BlackBlueberry01)
+
 Arduino & Robotics Developer | Exploring ROS, Python, CAD & AI/ML | Mechanical Engineering , MNIT Jaipur 
 
 About Section
